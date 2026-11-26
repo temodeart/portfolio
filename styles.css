@@ -637,6 +637,16 @@ a[target="_blank"]::after {
   text-wrap: pretty;
 }
 
+/* A card that leaves the site keeps the usual out-arrow, parked in the top
+   corner instead of trailing after the card's last flex item. */
+.card[target="_blank"]::after {
+  position: absolute;
+  top: 24px;
+  right: 20px;
+  margin: 0;
+  color: var(--text-3);
+}
+
 .card-app { aspect-ratio: 1; }
 
 /* Reserve the icon's corner so long copy never runs underneath it. */
