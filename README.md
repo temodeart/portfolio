@@ -12,7 +12,7 @@ No build step, no dependencies. Three files:
 | `script.js` | Tab switching, Work-row hover, the Ulaanbaatar clock |
 | `article.css` | Article pages only. Loaded *after* `styles.css`, which holds the tokens |
 | `article.js` | Article pages only: the side index tracks which section you're reading |
-| `effects.css`, `effects.js` | Opt-in effects. Loaded everywhere, inert until switched on |
+| `effects.css`, `effects.js` | Opt-in effects. Switched off for now: no page loads them (see Effects) |
 | `work/`, `writing/`, `apps/`, `games/` | One standalone HTML file per article |
 | `images/` | Previews, app icons, game art, article figures — all placeholders |
 
@@ -151,6 +151,14 @@ In-page jumps scroll smoothly (`scroll-behavior: smooth` on `html`), switched
 off automatically for anyone who asked for reduced motion.
 
 ## Effects
+
+> **Switched off for now.** Every page used to carry three lines for this: the
+> inline `<head>` script that reads `localStorage`, the `effects.css` link and
+> the `effects.js` script. All three are gone, so nobody gets effects, not even
+> people who turned them on before the toggle was hidden. Their stored `fx=on`
+> is left alone. The files and the hidden toggle are still here. To bring
+> effects back, put those three lines back on every page (reverting the commit
+> that removed them does it).
 
 The site ships with effects **off**, and that state is the design of record.
 The toggle at the far end of the header row turns them on.
